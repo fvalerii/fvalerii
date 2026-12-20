@@ -34,7 +34,7 @@ Earlier in my career, I led division-level restructuring, built banking units fr
 - **Achievements:** Built a hybrid Python-plus-LLM agent to optimize marketing campaign budget allocation under strict business constraints and calibration checks. Achieved **500/500 verified cases**, **35/35 calibration allocation sets**, and **68 passing unit tests** at **$23.92** total API cost.
 
 ### **2. PPIH-Bench — Invisible Unicode Agent Bench** *(Nov 2026)*
-- **Associated With:** micro1 Eval Hackathon *(recognized for frontier AI research vetting)*
+- **Associated With:** micro1 Eval Hackathon 
 - **Repo:** [github.com/fvalerii/invisible-unicode-agent-bench](https://github.com/fvalerii/invisible-unicode-agent-bench)
 - **Achievements:** Designed a 5-task secure text-handling benchmark testing Unicode sanitizers (Trojan Source bidi controls, zero-width & nested tags, annotation/format controls, Unicode tag ASCII smuggling, and variation selectors) across three delivery channels (`text`, `tool`, and headless **Claude Code**) using Claude Haiku 5.5, Sonnet 5.5, and Opus 5.5 (**135 reported trials + 15 pilot**).
 - **Upstream Impact:** Built a zero-LLM-judge grader validated on 5 references (1.0) and 40 single-defect variants (0.0). Exposed a CLI harness escape-decoding bug (`\uXXXX`) that dropped Sonnet 5.5 and Opus 5.5 from **80–100%** API scores to **27%** in Claude Code (CLI 2.1.319), with agents falsely claiming files were pure ASCII in **23/23 failures**. Contributed repro data to `anthropics/claude-code#116688` and verified the fix on CLI 2.1.352 (**15/15** across all three models).
